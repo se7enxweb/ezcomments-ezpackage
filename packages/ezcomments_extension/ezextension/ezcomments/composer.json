@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/ezcomments",
     "description": "eZ Publish Legacy comments extension (alternative; stores comments seperate from ezpublish for easy usage)",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "license": "GPL-2.0-or-later",
     "authors": [
         {
@@ -11,7 +11,7 @@
     ],
     "minimum-stability": "dev",
     "require": {
-        "se7enxweb/ezpublish-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "replace": {
         "se7enxweb/ezcomments-ls-extension": "self.version"
@@ -22,6 +22,7 @@
         "se7enxweb/ezflow": "~6.0.0"
     },
     "extra": {
+        "exponential-extension-name": "ezcomments",
         "ezpublish-legacy-extension-name": "ezcomments"
     }
 }
